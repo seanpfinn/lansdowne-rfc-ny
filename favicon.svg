@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64"><defs><symbol id="castle" viewBox="0 0 100 84">
+<path fill="#D7262E" d="M12 20c-2-6 1-9 4-13 0 4 2 5 3 3 1-3 0-6 2-9 2 4 6 7 6 12 0 3-1 5-2 7zM74 20c-2-6 1-9 4-13 0 4 2 5 3 3 1-3 0-6 2-9 2 4 6 7 6 12 0 3-1 5-2 7z"/>
+<path fill="#F6C21B" d="M9 21h4v-4h4v4h3v-4h4v4h4v-4h4v4h0v59H9zM71 21h4v-4h4v4h3v-4h4v4h4v-4h4v4v59H71zM32 45h4v-5h4v5h4v-5h4v5h4v-5h4v5h4v-5h4v5h2v35H32z"/>
+<path fill="#0E0E0E" d="M43 80V66a7 7 0 0 1 14 0v14zM19 40h2v-4h2v4h2v2h-2v6h-2v-6h-2zM79 40h2v-4h2v4h2v2h-2v6h-2v-6h-2z"/>
+<path fill="none" stroke="#0E0E0E" stroke-opacity=".35" stroke-width="1" d="M9 56h21M9 68h21M71 56h21M71 68h21M32 58h36M32 70h11M57 70h11"/>
+</symbol></defs><rect width="64" height="64" rx="14" fill="#121212"/><path d="M10 9Q32 5 54 9V35Q54 52 32 59Q10 52 10 35Z" fill="#0E0E0E" stroke="#F6C21B" stroke-width="3"/><use xlink:href="#castle" x="13" y="14" width="18" height="15"/><use xlink:href="#castle" x="33" y="14" width="18" height="15"/><use xlink:href="#castle" x="23" y="31" width="18" height="15"/></svg>
