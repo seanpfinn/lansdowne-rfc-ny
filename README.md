@@ -12,7 +12,7 @@ A single-file concept homepage for **lansdownerfcny.com**, the site of Lansdowne
 
 **Page order:** night-training photo hero with the latest result → proof band → the club (story, photos, a touchline timeline from 1993 to 2026) → the Lansdowne week (Tue / Thu / Sat / After) → fall fixtures scoreboard → player voices + new head coach → Johnny Triangles Tournament (photos in pizza-slice triangles) → youth → find your number → join → sponsors → FAQ → footer.
 
-**Carried over from the live brand:** the crest (redrawn as SVG from the live `Lansdowne.png`), the black-and-amber palette (`#FEA917` is the site's UI color, darkened to `#7A4B00` for text on light), Teko display caps (the site's heading face) and Poppins body (the site's text face), plus the club's own photos and phrases ("Irish by Heritage. Open to All.", "the bhoys").
+**Carried over from the live brand:** the crest (redrawn as SVG from the live `Lansdowne.png`), the black-and-amber palette (`#FEA917` is the site's UI color, darkened to `#7A4B00` for text on light), Teko display caps (the site's heading face) and Poppins body (the site's text face), the red, gold and black hoops of the club kit (a band over the proof strip), plus the club's own photos and phrases ("Irish by Heritage. Open to All.", "the bhoys").
 
 ## Audit summary (live site, December 2026)
 
